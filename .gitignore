@@ -43,3 +43,23 @@ new_FEM_exports/
 .env.*
 *.pem
 *.key
+
+# Local research results
+/Results/
+*.zip
+*.csv.gz
+
+# Abaqus intermediate files
+*.abq
+*.res
+*.sel
+*.stt
+*.pac
+
+# Generated research exports
+/H*_exports/
+/H*_export/
+/H*_ODB/
+/H*_source_C4/
+/H*_probes/
+/H5_bridge/
