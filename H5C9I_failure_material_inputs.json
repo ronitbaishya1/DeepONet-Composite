@@ -1,0 +1,33 @@
+{
+  "purpose": "Fill from actual glass-epoxy material tests/literature before generating Abaqus progressive damage; NULLS ARE INTENTIONAL",
+  "geometry": {
+    "plies_and_orientations_deg": null,
+    "ply_thickness_mm": null,
+    "cohesive_interface_locations": null,
+    "beam_loading_and_supports": null
+  },
+  "intralaminar_strengths_MPa": {
+    "X_t": null,
+    "X_c": null,
+    "Y_t": null,
+    "Y_c": null,
+    "S_12": null
+  },
+  "cohesive_strengths_MPa": {
+    "t_n0": null,
+    "t_s0": null,
+    "t_t0": null
+  },
+  "fracture_toughness_N_per_mm": {
+    "G_Ic": null,
+    "G_IIc": null,
+    "G_IIIc": null
+  },
+  "cohesive_stiffness_units_MPa_per_mm": {
+    "K_n": null,
+    "K_s": null,
+    "K_t": null
+  },
+  "mixed_mode": {"BK_eta": null},
+  "notes": "Keep cohesive ply interfaces separate from artificial FE-NO domain coupling interfaces. Do not convert ILSS measured in short-beam bending directly into mode-II fracture energy."
+}

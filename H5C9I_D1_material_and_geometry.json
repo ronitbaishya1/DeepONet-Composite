@@ -1,0 +1,109 @@
+{
+  "calibration_note": "LITERATURE-INFORMED EXPLORATORY FE BENCHMARK ONLY. Elastic+cohesive values are based on triaxial E-glass/epoxy laminate data, not a calibrated two-ply unidirectional material. Poisson ratios other than nu12, unmeasured 3D constants, mode III toughness, BK exponent, penalty stiffness, layup, and displacement limit are assumptions. No claim of physically validated fracture or direct comparability to original 65V.",
+  "geometry": {
+    "length_mm": 24.0,
+    "width_mm": 4.0,
+    "total_thickness_mm": 8.0,
+    "nx_even": 24,
+    "ny": 4,
+    "nz_per_ply": 2,
+    "ply_angles_deg": [
+      0.0,
+      0.0
+    ],
+    "max_midspan_deflection_mm": 0.5
+  },
+  "ply_engineering_constants_MPa": {
+    "E1": 22620.0,
+    "E2": 10810.0,
+    "E3": 10810.0,
+    "nu12": 0.3,
+    "nu13": 0.3,
+    "nu23": 0.4,
+    "G12": 6130.0,
+    "G13": 3100.0,
+    "G23": 3100.0
+  },
+  "cohesive": {
+    "Kn_MPa_per_mm": 162150.0,
+    "Ks_MPa_per_mm": 162150.0,
+    "Kt_MPa_per_mm": 162150.0,
+    "Tn_MPa": 36.9,
+    "Ts_MPa": 45.6,
+    "Tt_MPa": 45.6,
+    "GIc_N_per_mm": 0.86,
+    "GIIc_N_per_mm": 1.43,
+    "GIIIc_N_per_mm": 1.43,
+    "BK_eta": 1.45
+  },
+  "provenance": {
+    "ply_properties_source": "Wang et al., Materials 2026, 19(19), 4065, Table 2 (triax GF/epoxy): E1=22.62 GPa, E2=10.81 GPa, nu12=0.30, G12=6.13 GPa, G23=3.1 GPa. Paper states G13=G23. E3=E2, nu13=nu12 and nu23=0.40 are MODEL ASSUMPTIONS, not measured in that paper. https://www.mdpi.com/1996-1944/19/19/4065",
+    "cohesive_strengths_source": "Wang et al., Materials 2026 Table 3 (triax GF/epoxy): Tn=36.9 MPa; Ts=45.6 MPa. Tt=Ts is a MODEL ASSUMPTION. Kn=Ks=Kt=alpha E3 / t_ply with alpha=60 and t_ply=4mm is a NUMERICAL PENALTY-STIFFNESS CHOICE motivated by Turon recommendation; not measured. https://www.mdpi.com/1996-1944/19/19/4065; https://pmc.ncbi.nlm.nih.gov/articles/PMC6567821/",
+    "fracture_energies_source": "Wang et al., Materials 2026 Table 3 (triax GF/epoxy): GIc=0.86 N/mm, GIIc=1.43 N/mm. GIIIc=GIIc is ASSUMED to enable BK; eta=1.45 is provisional sensitivity parameter, NOT measured for this GF/epoxy. https://www.mdpi.com/1996-1944/19/19/4065",
+    "geometry_layup_source": "Project coordinates Data/coordinates.csv indicate x=-12..12 mm, y=0..4 mm, z=0..8 mm. D1 generator uses translated 24x4x8 mm dimensions, but uses NEW two-ply [0/0] idealization and end-line supports, NOT full original 3Point geometry or the 2026 triax layup. Deflection 0.5 mm is an assumed initial ramp limit, not a measured failure displacement. https://github.com/ronitbaishya1/DeepONet-Composite/blob/main/Data/coordinates.csv"
+  },
+  "research_parameter_status": {
+    "measured_in_primary_paper": [
+      "E1",
+      "E2",
+      "nu12",
+      "G12",
+      "G23",
+      "Tn",
+      "Ts",
+      "GIc",
+      "GIIc"
+    ],
+    "estimated_by_primary_paper": [
+      "G13 (= G23)"
+    ],
+    "assumed_for_3d_pilot": [
+      "E3 (=E2)",
+      "nu13 (=nu12)",
+      "nu23 (0.40)",
+      "Tt (=Ts)",
+      "GIIIc (=GIIc)",
+      "BK_eta (1.45)",
+      "two-ply 0/0 layup",
+      "max_midspan_deflection (0.5 mm)",
+      "cohesive stiffness"
+    ],
+    "geometry_from_prior_project": [
+      "length 24 mm",
+      "width 4 mm",
+      "thickness 8 mm"
+    ],
+    "mesh_note": "nx=24 gives 1.0 mm axial elements; preserve generator self-test assumptions. MUST perform nx=48/96 mesh refinement after first data check; small cohesive process zones can be under-resolved",
+    "penalty_stiffness_calculation": "alpha=60, E3=10810 MPa, t_ply=8/2=4 mm -> K=60*10810/4=162150 MPa/mm for all directions (numerical assumption)",
+    "sensitivity_requirements": [
+      "BK eta e.g. 1.0/1.45/2.0",
+      "cohesive stiffness e.g. 0.5x/1x/2x",
+      "mesh refinement",
+      "ramp displacement and load control"
+    ],
+    "critical_limit": "A fully bonded, initially uncracked, two-ply model under simplified line-support bending may not initiate delamination. Failure is NOT guaranteed; no pre-crack is included.",
+    "units": "N, mm, MPa. 1 N/mm = 1000 J/m^2",
+    "model_limit": "Elastic plies + cohesive delamination only; no Hashin ply damage, no fiber breakage, no validated FE-NO hybrid failure results."
+  },
+  "publication_sources": [
+    {
+      "title": "Low-Velocity Impact Performance of Triax Glass Fabric Reinforced Poly(methyl methacrylate) Composites",
+      "authors": "Wang et al.",
+      "year": 2026,
+      "doi": "10.3390/ma19194065",
+      "url": "https://www.mdpi.com/1996-1944/19/19/4065",
+      "use": "Matched triax GF/epoxy elastic and cohesive source"
+    },
+    {
+      "title": "Mode I Interlaminar Fracture of Glass/Epoxy Unidirectional Laminates. Part II: Numerical Analysis",
+      "year": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6567821/",
+      "use": "Cohesive penalty stiffness formula K=alpha E3/t and warning of ill-conditioning"
+    },
+    {
+      "title": "Abaqus 2025: Defining the Cohesive Element Initial Geometry",
+      "url": "https://docs.software.vt.edu/abaqusv2025/English/SIMACAEELMRefMap/simaelm-c-cohesiveinit.htm",
+      "use": "Constitutive thickness=1 for traction separation"
+    }
+  ]
+}

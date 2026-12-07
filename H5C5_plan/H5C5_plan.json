@@ -1,0 +1,89 @@
+{
+  "stage": "H5-C5-A",
+  "model_selection": "H5-C4 only; weights frozen before H5-C5 holdout",
+  "source_sha256": {
+    "components_sha256": "c84218c30737d94be0618d28206fa8c8e2aec93066ffe7112770bebe1dc8a93d",
+    "faces_sha256": "19bd87d502ec1e1717605ff0f65f7f10f9615c7bacbcca57f48ba372440aabac",
+    "summary_sha256": "0614872446c6e8f79f43cdf338f6699c55b479fff97c10d159c72fbb325708bd"
+  },
+  "anchor_sha256": "4adff1c0ff5cf390712cd1e454d405ab782f1e0c0860c1850156a880c10ee0d7",
+  "q_columns": [
+    6,
+    15
+  ],
+  "finite_difference_normalized_q": 0.01,
+  "center_offsets_normalized_q": [
+    -0.04,
+    0.04
+  ],
+  "ridge_fraction": 0.2,
+  "jobs_expected": 8,
+  "cases": [
+    {
+      "job": "C5_L_N04_M",
+      "region": "inner_left",
+      "input_q_index_0based": 6,
+      "center_normalized_q_shift": -0.04,
+      "fd_sign": -1,
+      "total_normalized_q_shift": -0.05
+    },
+    {
+      "job": "C5_L_N04_P",
+      "region": "inner_left",
+      "input_q_index_0based": 6,
+      "center_normalized_q_shift": -0.04,
+      "fd_sign": 1,
+      "total_normalized_q_shift": -0.03
+    },
+    {
+      "job": "C5_L_P04_M",
+      "region": "inner_left",
+      "input_q_index_0based": 6,
+      "center_normalized_q_shift": 0.04,
+      "fd_sign": -1,
+      "total_normalized_q_shift": 0.03
+    },
+    {
+      "job": "C5_L_P04_P",
+      "region": "inner_left",
+      "input_q_index_0based": 6,
+      "center_normalized_q_shift": 0.04,
+      "fd_sign": 1,
+      "total_normalized_q_shift": 0.05
+    },
+    {
+      "job": "C5_R_N04_M",
+      "region": "inner_right",
+      "input_q_index_0based": 15,
+      "center_normalized_q_shift": -0.04,
+      "fd_sign": -1,
+      "total_normalized_q_shift": -0.05
+    },
+    {
+      "job": "C5_R_N04_P",
+      "region": "inner_right",
+      "input_q_index_0based": 15,
+      "center_normalized_q_shift": -0.04,
+      "fd_sign": 1,
+      "total_normalized_q_shift": -0.03
+    },
+    {
+      "job": "C5_R_P04_M",
+      "region": "inner_right",
+      "input_q_index_0based": 15,
+      "center_normalized_q_shift": 0.04,
+      "fd_sign": -1,
+      "total_normalized_q_shift": 0.03
+    },
+    {
+      "job": "C5_R_P04_P",
+      "region": "inner_right",
+      "input_q_index_0based": 15,
+      "center_normalized_q_shift": 0.04,
+      "fd_sign": 1,
+      "total_normalized_q_shift": 0.05
+    }
+  ],
+  "weights_csv_sha256": "6bcd81055ff2f77e62892a838138ff71e52e28190c1dc4d3f4e1659d9496b734",
+  "scope": "Prescribed-q NO subdomains only. No 7-region solve; actual NO must be re-evaluated for nonlinear tangent validation."
+}

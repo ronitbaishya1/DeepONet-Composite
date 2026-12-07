@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "old_rms": 0.01952257634940044,
+  "new_rms": 0.14868379463074885,
+  "ratio": 7.61599247812982,
+  "all_three_FE_patches_verified": true,
+  "unchanged_outer_NO": true,
+  "cannot_infer_sign_or_PCA_physical_correctness_from_algebra_only": true,
+  "only_one_q_cannot_identify_force_offset_versus_slope": true,
+  "anchor_sha256": "4adff1c0ff5cf390712cd1e454d405ab782f1e0c0860c1850156a880c10ee0d7",
+  "H5A_sha256": "cc296efd344a1176fbde418fe930c6c7250ce74efa03e6d1149cf768f74347f7"
+}

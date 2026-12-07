@@ -1,0 +1,130 @@
+{
+  "stage": "B9A11W2-H3",
+  "role": "PRE-REGISTERED untouched independent fixed-q validation",
+  "seed": 659113,
+  "cases_per_region": 6,
+  "case_count": 12,
+  "anchor_sha256": "4adff1c0ff5cf390712cd1e454d405ab782f1e0c0860c1850156a880c10ee0d7",
+  "source_B9A9_plan_sha256": "05852aabdf58e5c59ca11c97acf3a070b6cf16fbc66a5ae2303507e78fa0b674",
+  "h3_plan_sha256": "369712a112839d096ea26769c131940a03d03264d47850ecdc792736feb2dbb1",
+  "fixed_config": {
+    "method": "Galerkin",
+    "modes": 6,
+    "cap_rms_mm": 5e-06,
+    "fd_mm": 1e-06,
+    "ridge": 0.0001,
+    "candidate_tag": "pilot01"
+  },
+  "rows": [
+    {
+      "region": "inner_left",
+      "job": "H3_L01",
+      "group": "material",
+      "E1_MPa": 46754.73044662647,
+      "E2_MPa": 12450.044564434145,
+      "G12_MPa": 4796.760265556086,
+      "nearest_existing_normalized": 0.3457222784803513
+    },
+    {
+      "region": "inner_left",
+      "job": "H3_L02",
+      "group": "material",
+      "E1_MPa": 46302.25663460054,
+      "E2_MPa": 12486.612829627817,
+      "G12_MPa": 4759.797169432804,
+      "nearest_existing_normalized": 0.3054599660370937
+    },
+    {
+      "region": "inner_left",
+      "job": "H3_L03",
+      "group": "interface",
+      "E1_MPa": 46500.0,
+      "E2_MPa": 12500.0,
+      "G12_MPa": 4750.0,
+      "nearest_existing_normalized": 0.6879260232225234
+    },
+    {
+      "region": "inner_left",
+      "job": "H3_L04",
+      "group": "interface",
+      "E1_MPa": 46500.0,
+      "E2_MPa": 12500.0,
+      "G12_MPa": 4750.0,
+      "nearest_existing_normalized": 0.6507371648478506
+    },
+    {
+      "region": "inner_left",
+      "job": "H3_L05",
+      "group": "combined",
+      "E1_MPa": 47126.761483698945,
+      "E2_MPa": 12353.160079885205,
+      "G12_MPa": 4753.043458234539,
+      "nearest_existing_normalized": 0.5352657649313072
+    },
+    {
+      "region": "inner_left",
+      "job": "H3_L06",
+      "group": "combined",
+      "E1_MPa": 46914.66166577385,
+      "E2_MPa": 12680.483031861573,
+      "G12_MPa": 4802.561693105328,
+      "nearest_existing_normalized": 0.5884320670602377
+    },
+    {
+      "region": "inner_right",
+      "job": "H3_R01",
+      "group": "material",
+      "E1_MPa": 46336.817242666686,
+      "E2_MPa": 12412.53103927832,
+      "G12_MPa": 4804.055834824076,
+      "nearest_existing_normalized": 0.3914763570771295
+    },
+    {
+      "region": "inner_right",
+      "job": "H3_R02",
+      "group": "material",
+      "E1_MPa": 46243.82412778532,
+      "E2_MPa": 12432.96079779168,
+      "G12_MPa": 4767.995250824759,
+      "nearest_existing_normalized": 0.2797612819528979
+    },
+    {
+      "region": "inner_right",
+      "job": "H3_R03",
+      "group": "interface",
+      "E1_MPa": 46500.0,
+      "E2_MPa": 12500.0,
+      "G12_MPa": 4750.0,
+      "nearest_existing_normalized": 0.6441805924909558
+    },
+    {
+      "region": "inner_right",
+      "job": "H3_R04",
+      "group": "interface",
+      "E1_MPa": 46500.0,
+      "E2_MPa": 12500.0,
+      "G12_MPa": 4750.0,
+      "nearest_existing_normalized": 0.579929516886605
+    },
+    {
+      "region": "inner_right",
+      "job": "H3_R05",
+      "group": "combined",
+      "E1_MPa": 45892.547818421204,
+      "E2_MPa": 12436.086427228449,
+      "G12_MPa": 4700.854119679776,
+      "nearest_existing_normalized": 0.5795615501891013
+    },
+    {
+      "region": "inner_right",
+      "job": "H3_R06",
+      "group": "combined",
+      "E1_MPa": 47260.95776460573,
+      "E2_MPa": 12439.204194810944,
+      "G12_MPa": 4721.692456660502,
+      "nearest_existing_normalized": 0.5771968625648694
+    }
+  ],
+  "locked": true,
+  "no_holdout_evaluation_or_tuning_during_planning": true
+}

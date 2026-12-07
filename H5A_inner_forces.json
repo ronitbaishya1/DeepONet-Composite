@@ -1,0 +1,101 @@
+{
+  "stage": "H5-A",
+  "anchor_sha256": "4adff1c0ff5cf390712cd1e454d405ab782f1e0c0860c1850156a880c10ee0d7",
+  "q_normalized": [
+    -0.15544547847774703,
+    0.08330234996092802,
+    -0.6504622621476012,
+    0.5394992378042509,
+    -0.18182688723644216,
+    -0.10399240486475009,
+    -0.12088417433046582,
+    0.11349350409449738,
+    -0.14371427012761495,
+    0.04976618155754774,
+    1.349659698714044,
+    0.20055084363682937,
+    -0.5232434995183205,
+    -0.15500933845504716,
+    -0.032231100381943045,
+    1.2937031480274237,
+    0.4406121855439113,
+    -0.5535718598693267,
+    -0.37823363767845275,
+    0.16721692985585476,
+    1.0498797044189885,
+    -0.515921272968696,
+    -0.2844565278642029,
+    0.18290197734371533,
+    -0.963745297536632,
+    0.31009251166733554
+  ],
+  "material_MPa": [
+    46500.0,
+    12500.0,
+    4750.0
+  ],
+  "model_variant": "trained_B5",
+  "frozen": {
+    "modes": 6,
+    "cap_rms_mm": 5e-06,
+    "fd_mm": 1e-06,
+    "ridge": 0.0001,
+    "training_tag": "pilot01",
+    "method": "Galerkin"
+  },
+  "inner_force_N": {
+    "left_inner": [
+      -75.66736880751364,
+      -84.04672858461375,
+      -47.653699510843516,
+      44.86174929977116
+    ],
+    "center_left": [
+      27.484738571052755,
+      -367.2578706869889,
+      -65.17943435209742,
+      -12.047386726326174,
+      -6.541001892342302
+    ],
+    "center_right": [
+      28.175101543622596,
+      -369.3939353729717,
+      -68.9226113660557,
+      -9.427379484216777,
+      -14.814001772741506
+    ],
+    "right_inner": [
+      -77.18691800377223,
+      -82.59013602986509,
+      -44.97549927939403,
+      46.49131464136816
+    ]
+  },
+  "outer_force_source": "Windows old NO at this q; anchor estimates only at anchor q",
+  "per_region_checks": [
+    {
+      "region": "inner_left",
+      "mesh_max_distance_mm": 0.0,
+      "boundary_mismatch_mm": 0.0,
+      "correction_rms_mm": 5e-06,
+      "free_node_force_before_N": 13.356250737475634,
+      "free_node_force_after_N": 10.440806014939206,
+      "reduced_gram_condition": 6.583843405440304
+    },
+    {
+      "region": "inner_right",
+      "mesh_max_distance_mm": 0.0,
+      "boundary_mismatch_mm": 0.0,
+      "correction_rms_mm": 5e-06,
+      "free_node_force_before_N": 9.623270619935107,
+      "free_node_force_after_N": 8.398105249250543,
+      "reduced_gram_condition": 6.571799129745622
+    }
+  ],
+  "correction_does_not_use_FEM_truth": true,
+  "not_coupled": true,
+  "not_Abaqus_verified": true,
+  "anchor_old_RMS": 0.019522576349400432,
+  "anchor_candidate_frozen_FE_RMS_ESTIMATE": 0.14868379463074885,
+  "statement": "Only Windows complete three-FE-patch evaluation can verify new interface equilibrium"
+}
