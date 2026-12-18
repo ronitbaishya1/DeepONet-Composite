@@ -1,0 +1,8 @@
+{
+  "study": "check",
+  "rows": 1296,
+  "oracle_one_step_max": 1.576172661366124e-15,
+  "energy_monotone": true,
+  "numerical_pass": true,
+  "scope": "Exact residual and exact line search for all methods; normalized P1 metric ell=.08; cached operators; not deployable"
+}

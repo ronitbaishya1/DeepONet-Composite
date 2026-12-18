@@ -1,0 +1,9 @@
+{
+  "study": "standard",
+  "cases": 4080,
+  "groups": 10,
+  "numerical_pass": true,
+  "prior_replay_max_abs": 5.953570969552402e-15,
+  "prior_replay_count": 2640,
+  "scope": "Cached audited A3C FE operators; same mortar FE-FE reference; no new FE assembly, PyDEC execution, training or fine matching reference"
+}
