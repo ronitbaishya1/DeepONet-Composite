@@ -27,7 +27,6 @@ __pycache__/
 *.sim
 *.lck
 *.log
-EOF
 
 # Abaqus generated datasets and intermediate exports
 B*_exports/
